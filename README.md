@@ -2,6 +2,12 @@
 
 W Homebrew dodaj `klusekP/SensusPlay` albo odśwież repozytorium i wybierz aktualizację. IHU 3.2, pakiet 0x000000E7. Testy wykonuj na postoju.
 
+## 0.4.3-alpha • Porównanie z fabrycznym CarPlay
+
+Na postoju rozpocznij **Zdarzenia USB → Włącz odczyt USB** bez telefonu. Po 5 s podłącz iPhone’a. Po pojawieniu się fabrycznego CarPlay pozostaw go na ekranie przez 20 s. Wróć do SensusPlay z podłączonym telefonem, poczekaj 10 s i odłącz kabel. Po zakończeniu obserwacji zrób zdjęcia logów. Zanotuj moment uruchomienia CarPlay i odłączenia kabla.
+
+Porównujemy do 32 nazw portów. Przy przekroczeniu limitu pomijamy porównanie. Wpisy Apple oznaczają dopasowania w rejestrze. DUM [012] grupuje porty 0, 1 i 2 o tym samym wyniku. Odczyt OK oznacza odpowiedź odpowiedniej długości. Nazwy DLL dla EIP1, EIP2 i FIP1 pochodzą z rejestru, jeśli są dostępne. Historia portów używa nowych plików i nie wczytuje zapisów 0.4.2. Aplikacja nie odbiera obrazu CarPlay.
+
 ## 0.4.2-alpha • Historia portów USB
 
 Na postoju wybierz **Zdarzenia USB → Włącz odczyt USB** bez kabla. Po 5 sekundach podłącz iPhone’a, zaczekaj na fabryczny CarPlay, wróć do SensusPlay i odłącz telefon. W ciągu 90 sekund program sprawdza urządzenia DUM i wpisy sterowników co około pół sekundy, kiedy działa timer aplikacji i nie trwa test sprzętowy. Taki sam skan uruchamia **CarPlay → Szukaj USB i DiPO**.
