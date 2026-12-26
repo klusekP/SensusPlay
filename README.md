@@ -2,6 +2,16 @@
 
 W Homebrew dodaj `klusekP/SensusPlay` albo odśwież repozytorium i wybierz aktualizację. IHU 3.2, pakiet 0x000000E7. Testy wykonuj na postoju.
 
+## 0.2.0-alpha • DiPO i płynność obrazu
+
+Na postoju otwórz **CarPlay → USB i DiPO**. Zapisz wynik bez kabla, a potem powtórz z podłączonym iPhone’em po uruchomieniu fabrycznego CarPlay. Do porównania sterowników użyj też **Skan USB** zgodnie z opisem 0.1.7. Zachowaj parowanie.
+
+Client i Adapter pokazują liczbę znalezionych funkcji spośród 7 i 4 sprawdzanych w bibliotekach z katalogu APL. Błąd DLL oznacza problem z ładowaniem. Szczegóły są w `data/view.log`. Ten test nie wywołuje prywatnych funkcji DiPO i nie uruchamia sesji z telefonem.
+
+Na pełnym ekranie wybierz **Ruch H.264**. Próbka lokalna ma 180 klatek 748 × 840, z docelowym tempem 30 kl./s. Dotknięcie obrazu przerywa próbę. Po zakończeniu sfotografuj wynik. OMX liczy zdekodowane klatki, GLES liczy nowe klatki przekazane do rysowania. Średnia obejmuje czas od rozpoczęcia podawania danych do dekodera. Przy wolnym rysowaniu część klatek może zostać pominięta.
+
+Kody 130–135 oznaczają kolejno przekroczenie czasu, niepoprawny bufor NV12, niepełny wynik, problem z odczytem lub pojemnością bufora wejściowego, przerwanie i błąd programu shaderów. Przy błędzie 114 zamknij aplikację przed następną próbą.
+
 ## 0.1.8-alpha • projekcja lokalna
 
 Na postoju wybierz CarPlay. SensusPlay poprosi IHU o pełny ekran. Sprawdź sesję odczytuje ostatnie zdarzenie USB i sprawdza widoczność DiPO.exe i DipoClient.dll w katalogu APL. W tej kompilacji brakuje transportu CarPlay, więc żądanie nie zostanie wysłane. Obecność pliku nie potwierdza dostępności odbiornika. Nie zmieniaj parowania telefonu.
