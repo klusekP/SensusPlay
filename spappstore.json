@@ -5,15 +5,27 @@
     {
       "id": "0x000000E7",
       "name": "SensusPlay",
-      "version": "0.1.0-alpha",
-      "versionCode": 1,
-      "summary": "Offline video and touch test only. No CarPlay connection. Untested on IHU.",
+      "version": "0.1.1-alpha",
+      "versionCode": 2,
+      "summary": "Six offline tests: QML, four H.264 sizes, C++ bitmap. No CarPlay connection.",
       "author": "SensusPlay",
-      "url": "packages/0x000000E7-0.1.0-alpha.zip",
-      "size": 859826,
-      "sha256": "d480fd0028c9ba1c40556c81fa943757b82eddccb9c442b366c62a26040e9f72",
+      "url": "packages/0x000000E7-0.1.1-alpha.zip",
+      "size": 1859475,
+      "sha256": "64e34de5794072fd9e802e4c9d082002bff9cb476e1600fab558978fda44ab10",
       "ihu": [
         "3.2"
+      ],
+      "versions": [
+        {
+          "version": "0.1.0-alpha",
+          "versionCode": 1,
+          "url": "packages/0x000000E7-0.1.0-alpha.zip",
+          "size": 859826,
+          "sha256": "d480fd0028c9ba1c40556c81fa943757b82eddccb9c442b366c62a26040e9f72",
+          "ihu": [
+            "3.2"
+          ]
+        }
       ]
     }
   ]
