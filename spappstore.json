@@ -5,17 +5,27 @@
     {
       "id": "0x000000E7",
       "name": "SensusPlay",
-      "version": "0.1.6-alpha",
-      "versionCode": 7,
-      "summary": "USB diagnostics: foreground and background polling, empty responses and view changes.",
+      "version": "0.1.7-alpha",
+      "versionCode": 8,
+      "summary": "USB snapshot and baseline comparison for mounted media and active driver entries.",
       "author": "SensusPlay",
-      "url": "packages/0x000000E7-0.1.6-alpha.zip",
-      "size": 406593,
-      "sha256": "3d3229e1f1106fb5da43e458fca6ff3211ba8b5ee6bf3f9f74ee5052f3d9b33d",
+      "url": "packages/0x000000E7-0.1.7-alpha.zip",
+      "size": 408903,
+      "sha256": "cb91a2b59af7c526f6fab8965c694810b9a7389f5f42cd48125a1fc8df83af4f",
       "ihu": [
         "3.2"
       ],
       "versions": [
+        {
+          "version": "0.1.6-alpha",
+          "versionCode": 7,
+          "url": "packages/0x000000E7-0.1.6-alpha.zip",
+          "size": 406593,
+          "sha256": "3d3229e1f1106fb5da43e458fca6ff3211ba8b5ee6bf3f9f74ee5052f3d9b33d",
+          "ihu": [
+            "3.2"
+          ]
+        },
         {
           "version": "0.1.5-alpha",
           "versionCode": 6,

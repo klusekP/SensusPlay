@@ -2,17 +2,23 @@
 
 W Homebrew dodaj `klusekP/SensusPlay` albo odśwież repozytorium i wybierz aktualizację. IHU 3.2, pakiet 0x000000E7. Testy wykonuj na postoju.
 
+## 0.1.7-alpha • Skan USB
+
+Na postoju odłącz urządzenia USB i wybierz **Skan USB → Zapisz bez kabla**. Podłącz pendrive rozpoznawany przez Volvo, odczekaj kilka sekund i wybierz **Skanuj teraz**. Powtórz z samym iPhone’em. Po przełączeniu na CarPlay wróć do SensusPlay i ponów skan bez odłączania telefonu. Nie nadpisuj bazy. Baza zawiera tylko liczniki i jest zapisana w data/usb-base.bin.
+
+Skan liczy zamontowane katalogi UH oraz wpisy aktywnych sterowników Windows CE z oznaczeniami USB lub Apple. Nie mierzy napięcia ani stanu elektrycznego portu. Wpisy mogą pozostać aktywne bez telefonu. Znak ? oznacza niedostępny wynik. Drugi przycisk „Zdarzenia USB” uruchamia poprzedni test. Wersja eksperymentalna, bez odbiornika CarPlay.
+
 ## 0.1.6-alpha • diagnostyka USB
 
 Odczyt co około 100 ms. Próby to liczba wywołań, Puste oznacza brak zdarzenia, W tle liczy odczyty przy ukrytym oknie, Ukrycia liczy zmiany widoczności. Po powrocie z CarPlay zrób zdjęcie przed uruchomieniem nowej próby. Historia z 0.1.5 ma inny format i nie jest wczytywana.
 
-To wersja diagnostyczna bez odbiornika CarPlay. Na postoju otwórz Test USB • Apple, odłącz iPhone’a i włącz odczyt. Po kilku sekundach podłącz telefon do portu CarPlay. Po uruchomieniu fabrycznego CarPlay wróć do SensusPlay i otwórz Test USB • Apple bez rozpoczynania nowej próby.
+To wersja diagnostyczna bez odbiornika CarPlay. Na postoju otwórz Zdarzenia USB, odłącz iPhone’a i włącz odczyt. Po kilku sekundach podłącz telefon do portu CarPlay. Po uruchomieniu fabrycznego CarPlay wróć do SensusPlay i otwórz Zdarzenia USB bez rozpoczynania nowej próby.
 
 Przez maksymalnie 90 sekund program sprawdza ostatnie zdarzenie co około 100 ms, dopóki proces pracuje. Pierwszy odczyt może pochodzić sprzed próby. Historia pokazuje cztery ostatnie zmiany, najnowszą u góry. Czasy oznaczają moment odczytu od początku próby. Apple USB oznacza producenta urządzenia, nie potwierdzenie sesji. Plik data/usb-history.bin nie zawiera numeru seryjnego ani nazwy telefonu. Nowa próba nadpisuje zapis.
 
 ## 0.1.4-alpha • test USB
 
-Widok „Test USB • Apple” odczytuje ostatnie zdarzenie USB przez maksymalnie 90 sekund. Próbę rozpocznij na postoju z odłączonym telefonem. Włącz odczyt i podłącz iPhone’a. Wskazanie Apple oznacza identyfikator producenta, nie aktywną sesję. Brak odbiornika CarPlay. Nie zmieniaj parowania. Odczyt NDeviceLib wymaga weryfikacji na IHU 3.2.
+Widok „Zdarzenia USB” odczytuje ostatnie zdarzenie USB przez maksymalnie 90 sekund. Próbę rozpocznij na postoju z odłączonym telefonem. Włącz odczyt i podłącz iPhone’a. Wskazanie Apple oznacza identyfikator producenta, nie aktywną sesję. Brak odbiornika CarPlay. Nie zmieniaj parowania. Odczyt NDeviceLib wymaga weryfikacji na IHU 3.2.
 
 ## Testy z 0.1.3-alpha
 
