@@ -2,6 +2,12 @@
 
 W Homebrew dodaj `klusekP/SensusPlay` albo odśwież repozytorium i wybierz aktualizację. IHU 3.2, pakiet 0x000000E7. Testy wykonuj na postoju.
 
+## 0.4.4-alpha • Etapy USB i sieć
+
+Na postoju odłącz telefon i wybierz **Zdarzenia USB → Włącz odczyt USB**. Po 10 s podłącz odblokowanego iPhone’a, po kolejnych 50 s odłącz kabel. Pozostań w SensusPlay przez całe 90 s. Przejście do fabrycznego widoku CarPlay może przerwać test. Wybierz **Logi → Odśwież** i sfotografuj pierwszą stronę oraz wiersze z indeksami sieci.
+
+Etap opisuje obecność UHB1, URS2 i HID1 w rejestrze. Podsumowanie pokazuje do sześciu ostatnich etapów i zaobserwowane nazwy DLL. Licznik zmian sieci porównuje indeksy, typy i liczbę interfejsów z IPv4 według GetAdaptersInfo. Nie wykrywa zmian samego adresu ani interfejsów dostępnych wyłącznie przez IPv6. Nie zapisuje adresów IP ani MAC. Zmiany mogą dotyczyć innych połączeń. Test nie rozpoznaje roli USB ani aktywnej sesji CarPlay. Nowa historia v3 nie odczytuje historii portów z 0.4.3.
+
 ## 0.4.3-alpha • Porównanie z fabrycznym CarPlay
 
 Na postoju rozpocznij **Zdarzenia USB → Włącz odczyt USB** bez telefonu. Po 5 s podłącz iPhone’a. Po pojawieniu się fabrycznego CarPlay pozostaw go na ekranie przez 20 s. Wróć do SensusPlay z podłączonym telefonem, poczekaj 10 s i odłącz kabel. Po zakończeniu obserwacji zrób zdjęcia logów. Zanotuj moment uruchomienia CarPlay i odłączenia kabla.
