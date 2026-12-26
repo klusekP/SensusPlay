@@ -2,6 +2,10 @@
 
 W Homebrew dodaj `klusekP/SensusPlay` albo odśwież repozytorium i wybierz aktualizację. IHU 3.2, pakiet 0x000000E7. Testy wykonuj na postoju.
 
+## 0.4.5-alpha • Ponowne wydanie 0.4.4 (kod 18)
+
+Funkcje diagnostyczne pozostają bez zmian.
+
 ## 0.4.4-alpha • Etapy USB i sieć
 
 Na postoju odłącz telefon i wybierz **Zdarzenia USB → Włącz odczyt USB**. Po 10 s podłącz odblokowanego iPhone’a, po kolejnych 50 s odłącz kabel. Pozostań w SensusPlay przez całe 90 s. Przejście do fabrycznego widoku CarPlay może przerwać test. Wybierz **Logi → Odśwież** i sfotografuj pierwszą stronę oraz wiersze z indeksami sieci.

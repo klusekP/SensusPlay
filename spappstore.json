@@ -5,17 +5,27 @@
     {
       "id": "0x000000E7",
       "name": "SensusPlay",
-      "version": "0.4.4-alpha",
-      "versionCode": 17,
-      "summary": "USB driver changes, DUM metadata and persistent logs. No CarPlay transport or live phone video.",
+      "version": "0.4.5-alpha",
+      "versionCode": 18,
+      "summary": "USB stages and IPv4 adapter diagnostics. No live CarPlay video.",
       "author": "SensusPlay",
-      "url": "packages/0x000000E7-0.4.4-alpha.zip",
-      "size": 1542315,
-      "sha256": "154371f479549971ae2204432928c6f8ca2718a151183e123b00e344eda0d399",
+      "url": "packages/0x000000E7-0.4.5-alpha.zip",
+      "size": 1542300,
+      "sha256": "4eccd431c87272b32495376ed17943e93500e1cbc49d9f8fc24cfa10b9cab69f",
       "ihu": [
         "3.2"
       ],
       "versions": [
+        {
+          "version": "0.4.4-alpha",
+          "versionCode": 17,
+          "url": "packages/0x000000E7-0.4.4-alpha.zip",
+          "size": 1542315,
+          "sha256": "154371f479549971ae2204432928c6f8ca2718a151183e123b00e344eda0d399",
+          "ihu": [
+            "3.2"
+          ]
+        },
         {
           "version": "0.4.3-alpha",
           "versionCode": 16,
@@ -122,16 +132,6 @@
           "url": "packages/0x000000E7-0.1.5-alpha.zip",
           "size": 405976,
           "sha256": "a889da4e982afc1273d7468a7a62a4c657f40373cae2a3b05e3e802c9efb3c69",
-          "ihu": [
-            "3.2"
-          ]
-        },
-        {
-          "version": "0.1.4-alpha",
-          "versionCode": 5,
-          "url": "packages/0x000000E7-0.1.4-alpha.zip",
-          "size": 405101,
-          "sha256": "50653716518be015568bedd6b3482bd12641a3d842826f772197e9be897987b6",
           "ihu": [
             "3.2"
           ]
