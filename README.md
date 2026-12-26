@@ -2,6 +2,12 @@
 
 W Homebrew dodaj `klusekP/SensusPlay` albo odśwież repozytorium i wybierz aktualizację. IHU 3.2, pakiet 0x000000E7. Testy wykonuj na postoju.
 
+## 0.2.1-alpha • Logi na ekranie
+
+Na postoju wykonaj próby USB, DiPO i H.264. Wróć do siatki i wybierz **Logi** w prawym górnym rogu. Strona 1 zawiera najnowsze wpisy. Zrób zdjęcie z numerem strony i użyj **Starsze**, aby sfotografować wcześniejsze wyniki. **Nowsze** wraca do późniejszych zdarzeń. **Odśwież** wczytuje nowe wpisy i wraca na stronę 1.
+
+Widok obejmuje ostatnie 120 wpisów bieżącego uruchomienia. Zawiera czas, wynik skanu, kody błędów, brakujące funkcje DiPO i liczniki obrazu. Przełączenie aplikacji w tło zachowuje wpisy, dopóki system nie zakończy procesu. Zrób zdjęcia przed zamknięciem aplikacji.
+
 ## 0.2.0-alpha • DiPO i płynność obrazu
 
 Na postoju otwórz **CarPlay → USB i DiPO**. Zapisz wynik bez kabla, a potem powtórz z podłączonym iPhone’em po uruchomieniu fabrycznego CarPlay. Do porównania sterowników użyj też **Skan USB** zgodnie z opisem 0.1.7. Zachowaj parowanie.
