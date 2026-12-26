@@ -2,6 +2,12 @@
 
 W Homebrew dodaj `klusekP/SensusPlay` albo odśwież repozytorium i wybierz aktualizację. IHU 3.2, pakiet 0x000000E7. Testy wykonuj na postoju.
 
+## 0.4.0-alpha • Pierwszy moduł odbiornika
+
+Na postoju wybierz **CarPlay → Szukaj USB i DiPO** bez kabla. Po pięciu sekundach podłącz iPhone’a. Po uruchomieniu fabrycznego CarPlay wróć do SensusPlay, odłącz telefon i sprawdź **Logi**. Obserwacja trwa do 90 sekund. Zmiana liczby sterowników, nowy wpis Apple i zdarzenie Apple USB to osobne wyniki. Żaden nie potwierdza sesji CarPlay.
+
+**Ruch H.264** prowadzi lokalny film przez moduł sesji C++, wejście OpenMAX i GLES. Odczekaj do końca i sfotografuj liczniki. Kod 137 oznacza błąd modułu sesji. Wersja nie zawiera transportu iAP2, uwierzytelniania MFi ani transmisji z iPhone’a. Zachowaj parowanie fabryczne.
+
 ## 0.3.0-alpha • Zmiany USB i pomiary obrazu
 
 Na postoju wybierz **Zdarzenia USB → Włącz odczyt USB** bez kabla. Po 5 s podłącz iPhone’a, zaczekaj na fabryczny CarPlay i wróć do SensusPlay. Wybierz **CarPlay → USB i DiPO** z telefonem, a następnie ponownie po odłączeniu. Podczas 90 s obserwacji aplikacja sprawdza sterowniki co około sekundę, o ile działa jej timer i nie trwa test sprzętowy. Zmiany liczników nie identyfikują telefonu. Powtórzenia są grupowane. Ścieżki DLL i błędy odczytu atrybutów są raportowane osobno.

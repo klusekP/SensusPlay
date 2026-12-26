@@ -5,17 +5,27 @@
     {
       "id": "0x000000E7",
       "name": "SensusPlay",
-      "version": "0.3.0-alpha",
-      "versionCode": 12,
-      "summary": "USB change tracking, DiPO module checks and video timing. No CarPlay transport or live phone video.",
+      "version": "0.4.0-alpha",
+      "versionCode": 13,
+      "summary": "USB discovery and local H.264 receiver test. No CarPlay transport or live phone video.",
       "author": "SensusPlay",
-      "url": "packages/0x000000E7-0.3.0-alpha.zip",
-      "size": 1534479,
-      "sha256": "21400dfbb3adcec7ccf62bf4e7c23bb6eabf54e1cd33f2ac1af64744228c85ac",
+      "url": "packages/0x000000E7-0.4.0-alpha.zip",
+      "size": 1535360,
+      "sha256": "5acb1cc8604f51d2ae9501df1e0f0cf91821d4973c72c89a3ab23cd49df13e19",
       "ihu": [
         "3.2"
       ],
       "versions": [
+        {
+          "version": "0.3.0-alpha",
+          "versionCode": 12,
+          "url": "packages/0x000000E7-0.3.0-alpha.zip",
+          "size": 1534479,
+          "sha256": "21400dfbb3adcec7ccf62bf4e7c23bb6eabf54e1cd33f2ac1af64744228c85ac",
+          "ihu": [
+            "3.2"
+          ]
+        },
         {
           "version": "0.2.1-alpha",
           "versionCode": 11,
