@@ -5,17 +5,27 @@
     {
       "id": "0x000000E7",
       "name": "SensusPlay",
-      "version": "0.2.1-alpha",
-      "versionCode": 11,
-      "summary": "On-screen logs for USB, DiPO and OpenMAX/GLES. No CarPlay transport or live phone video.",
+      "version": "0.3.0-alpha",
+      "versionCode": 12,
+      "summary": "USB change tracking, DiPO module checks and video timing. No CarPlay transport or live phone video.",
       "author": "SensusPlay",
-      "url": "packages/0x000000E7-0.2.1-alpha.zip",
-      "size": 1533391,
-      "sha256": "f83cbe2e627160fdb25c396727aedeb135e25fb80dc585b645c9b6756082b3cd",
+      "url": "packages/0x000000E7-0.3.0-alpha.zip",
+      "size": 1534479,
+      "sha256": "21400dfbb3adcec7ccf62bf4e7c23bb6eabf54e1cd33f2ac1af64744228c85ac",
       "ihu": [
         "3.2"
       ],
       "versions": [
+        {
+          "version": "0.2.1-alpha",
+          "versionCode": 11,
+          "url": "packages/0x000000E7-0.2.1-alpha.zip",
+          "size": 1533391,
+          "sha256": "f83cbe2e627160fdb25c396727aedeb135e25fb80dc585b645c9b6756082b3cd",
+          "ihu": [
+            "3.2"
+          ]
+        },
         {
           "version": "0.2.0-alpha",
           "versionCode": 10,

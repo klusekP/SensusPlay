@@ -2,6 +2,12 @@
 
 W Homebrew dodaj `klusekP/SensusPlay` albo odśwież repozytorium i wybierz aktualizację. IHU 3.2, pakiet 0x000000E7. Testy wykonuj na postoju.
 
+## 0.3.0-alpha • Zmiany USB i pomiary obrazu
+
+Na postoju wybierz **Zdarzenia USB → Włącz odczyt USB** bez kabla. Po 5 s podłącz iPhone’a, zaczekaj na fabryczny CarPlay i wróć do SensusPlay. Wybierz **CarPlay → USB i DiPO** z telefonem, a następnie ponownie po odłączeniu. Podczas 90 s obserwacji aplikacja sprawdza sterowniki co około sekundę, o ile działa jej timer i nie trwa test sprzętowy. Zmiany liczników nie identyfikują telefonu. Powtórzenia są grupowane. Ścieżki DLL i błędy odczytu atrybutów są raportowane osobno.
+
+Po obserwacji wybierz **Ruch H.264** i poczekaj na wynik bez dotykania ekranu. W **Logach** sfotografuj wynik OMX/GLES, liczbę wysłanych i pominiętych klatek, czas kopiowania NV12 i czas wywołań GLES na CPU. Te czasy mogą się pokrywać. Pomiar nie obejmuje wstępnego wczytania pliku. Kod 136 oznacza zmianę okna. Aplikacja nie przejmuje sesji CarPlay.
+
 ## 0.2.1-alpha • Logi na ekranie
 
 Na postoju wykonaj próby USB, DiPO i H.264. Wróć do siatki i wybierz **Logi** w prawym górnym rogu. Strona 1 zawiera najnowsze wpisy. Zrób zdjęcie z numerem strony i użyj **Starsze**, aby sfotografować wcześniejsze wyniki. **Nowsze** wraca do późniejszych zdarzeń. **Odśwież** wczytuje nowe wpisy i wraca na stronę 1.
