@@ -5,17 +5,27 @@
     {
       "id": "0x000000E7",
       "name": "SensusPlay",
-      "version": "0.4.9-alpha",
-      "versionCode": 22,
-      "summary": "Experimental preview of the factory CarPlay picture. View only, no touch.",
+      "version": "0.4.10-alpha",
+      "versionCode": 23,
+      "summary": "CarPlay picture test: a helper counts and records a few seconds to your stick.",
       "author": "SensusPlay",
-      "url": "packages/0x000000E7-0.4.9-alpha.zip",
-      "size": 1517272,
-      "sha256": "74ea7fddd8f9fa9f2f69810220d5d04057a1694730205c7e40eacfafb5806c26",
+      "url": "packages/0x000000E7-0.4.10-alpha.zip",
+      "size": 1526117,
+      "sha256": "665c894649e15a49ae204a6f8a3f08ba4fa3fcc84524e34b313c67ed54771cd3",
       "ihu": [
         "3.2"
       ],
       "versions": [
+        {
+          "version": "0.4.9-alpha",
+          "versionCode": 22,
+          "url": "packages/0x000000E7-0.4.9-alpha.zip",
+          "size": 1517272,
+          "sha256": "74ea7fddd8f9fa9f2f69810220d5d04057a1694730205c7e40eacfafb5806c26",
+          "ihu": [
+            "3.2"
+          ]
+        },
         {
           "version": "0.4.8-alpha",
           "versionCode": 21,
@@ -122,16 +132,6 @@
           "url": "packages/0x000000E7-0.2.1-alpha.zip",
           "size": 1533391,
           "sha256": "f83cbe2e627160fdb25c396727aedeb135e25fb80dc585b645c9b6756082b3cd",
-          "ihu": [
-            "3.2"
-          ]
-        },
-        {
-          "version": "0.2.0-alpha",
-          "versionCode": 10,
-          "url": "packages/0x000000E7-0.2.0-alpha.zip",
-          "size": 1530696,
-          "sha256": "e424c115b2cd8c294eac21726c6503b927284987a07c373712dd0d063bd801a5",
           "ihu": [
             "3.2"
           ]
