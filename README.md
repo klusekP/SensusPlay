@@ -2,6 +2,12 @@
 
 W Homebrew dodaj `klusekP/SensusPlay` albo odśwież repozytorium i wybierz aktualizację. IHU 3.2, pakiet 0x000000E7. Testy wykonuj na postoju.
 
+## 0.1.8-alpha • projekcja lokalna
+
+Na postoju wybierz CarPlay. SensusPlay poprosi IHU o pełny ekran. Sprawdź sesję odczytuje ostatnie zdarzenie USB i sprawdza widoczność DiPO.exe i DipoClient.dll w katalogu APL. W tej kompilacji brakuje transportu CarPlay, więc żądanie nie zostanie wysłane. Obecność pliku nie potwierdza dostępności odbiornika. Nie zmieniaj parowania telefonu.
+
+Próbka H.264 przekazuje pojedynczą lokalną klatkę 748 × 840 przez moduł sesji do OpenMAX. Wynik jest wyświetlany jako BMP w QML. Dotknij obrazu, aby wrócić. Nie jest to transmisja z iPhone’a. Podgląd na Macu korzysta z FFmpeg i symuluje odpowiedzi hosta.
+
 ## 0.1.7-alpha • Skan USB
 
 Na postoju odłącz urządzenia USB i wybierz **Skan USB → Zapisz bez kabla**. Podłącz pendrive rozpoznawany przez Volvo, odczekaj kilka sekund i wybierz **Skanuj teraz**. Powtórz z samym iPhone’em. Po przełączeniu na CarPlay wróć do SensusPlay i ponów skan bez odłączania telefonu. Nie nadpisuj bazy. Baza zawiera tylko liczniki i jest zapisana w data/usb-base.bin.
