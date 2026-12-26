@@ -5,17 +5,27 @@
     {
       "id": "0x000000E7",
       "name": "SensusPlay",
-      "version": "0.4.5-alpha",
-      "versionCode": 18,
+      "version": "0.4.6-alpha",
+      "versionCode": 19,
       "summary": "USB stages and IPv4 adapter diagnostics. No live CarPlay video.",
       "author": "SensusPlay",
-      "url": "packages/0x000000E7-0.4.5-alpha.zip",
-      "size": 1542300,
-      "sha256": "4eccd431c87272b32495376ed17943e93500e1cbc49d9f8fc24cfa10b9cab69f",
+      "url": "packages/0x000000E7-0.4.6-alpha.zip",
+      "size": 1502735,
+      "sha256": "2ede8e8b85c60dd13f42b982926197a948b441bc1756b6ad1288650ad5e5e17c",
       "ihu": [
         "3.2"
       ],
       "versions": [
+        {
+          "version": "0.4.5-alpha",
+          "versionCode": 18,
+          "url": "packages/0x000000E7-0.4.5-alpha.zip",
+          "size": 1542300,
+          "sha256": "4eccd431c87272b32495376ed17943e93500e1cbc49d9f8fc24cfa10b9cab69f",
+          "ihu": [
+            "3.2"
+          ]
+        },
         {
           "version": "0.4.4-alpha",
           "versionCode": 17,
@@ -122,16 +132,6 @@
           "url": "packages/0x000000E7-0.1.6-alpha.zip",
           "size": 406593,
           "sha256": "3d3229e1f1106fb5da43e458fca6ff3211ba8b5ee6bf3f9f74ee5052f3d9b33d",
-          "ihu": [
-            "3.2"
-          ]
-        },
-        {
-          "version": "0.1.5-alpha",
-          "versionCode": 6,
-          "url": "packages/0x000000E7-0.1.5-alpha.zip",
-          "size": 405976,
-          "sha256": "a889da4e982afc1273d7468a7a62a4c657f40373cae2a3b05e3e802c9efb3c69",
           "ihu": [
             "3.2"
           ]

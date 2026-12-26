@@ -2,6 +2,10 @@
 
 W Homebrew dodaj `klusekP/SensusPlay` albo odśwież repozytorium i wybierz aktualizację. IHU 3.2, pakiet 0x000000E7. Testy wykonuj na postoju.
 
+## 0.4.6-alpha • Obraz 748 × 856
+
+Na postoju wybierz **CarPlay → Ruch H.264**. Sześć sekund lokalnego filmu wypełnia obszar aplikacji 748 × 856. Osobna próbka nieruchoma pozostaje w formacie 748 × 840. Wersja nie odbiera obrazu z iPhone’a. Interfejs sieciowy pojawiający się po podłączeniu kabla nie potwierdza sesji.
+
 ## 0.4.5-alpha • Ponowne wydanie 0.4.4 (kod 18)
 
 Funkcje diagnostyczne pozostają bez zmian.
