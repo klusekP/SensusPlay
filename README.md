@@ -2,11 +2,13 @@
 
 W Homebrew dodaj `klusekP/SensusPlay` albo odśwież repozytorium i wybierz aktualizację. IHU 3.2, pakiet 0x000000E7. Testy wykonuj na postoju.
 
-## 0.1.5-alpha • historia USB
+## 0.1.6-alpha • diagnostyka USB
+
+Odczyt co około 100 ms. Próby to liczba wywołań, Puste oznacza brak zdarzenia, W tle liczy odczyty przy ukrytym oknie, Ukrycia liczy zmiany widoczności. Po powrocie z CarPlay zrób zdjęcie przed uruchomieniem nowej próby. Historia z 0.1.5 ma inny format i nie jest wczytywana.
 
 To wersja diagnostyczna bez odbiornika CarPlay. Na postoju otwórz Test USB • Apple, odłącz iPhone’a i włącz odczyt. Po kilku sekundach podłącz telefon do portu CarPlay. Po uruchomieniu fabrycznego CarPlay wróć do SensusPlay i otwórz Test USB • Apple bez rozpoczynania nowej próby.
 
-Przez maksymalnie 90 sekund program sprawdza ostatnie zdarzenie co 500 ms, dopóki proces pracuje. Pierwszy odczyt może pochodzić sprzed próby. Historia pokazuje cztery ostatnie zmiany, najnowszą u góry. Czasy oznaczają moment odczytu od początku próby. Apple USB oznacza producenta urządzenia, nie potwierdzenie sesji. Plik data/usb-history.bin nie zawiera numeru seryjnego ani nazwy telefonu. Nowa próba nadpisuje zapis.
+Przez maksymalnie 90 sekund program sprawdza ostatnie zdarzenie co około 100 ms, dopóki proces pracuje. Pierwszy odczyt może pochodzić sprzed próby. Historia pokazuje cztery ostatnie zmiany, najnowszą u góry. Czasy oznaczają moment odczytu od początku próby. Apple USB oznacza producenta urządzenia, nie potwierdzenie sesji. Plik data/usb-history.bin nie zawiera numeru seryjnego ani nazwy telefonu. Nowa próba nadpisuje zapis.
 
 ## 0.1.4-alpha • test USB
 
