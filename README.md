@@ -2,9 +2,9 @@
 
 W Homebrew dodaj `klusekP/SensusPlay` albo odśwież repozytorium i wybierz aktualizację. IHU 3.2, pakiet 0x000000E7. Testy wykonuj na postoju.
 
-## 0.1.2-alpha
+## 0.1.3-alpha
 
-Wybierz **6 testów**. Nagraj pasek diagnostyczny przez kilka sekund dla każdego testu.
+Wybierz **10 testów**. Nagraj pasek diagnostyczny przez kilka sekund dla każdego testu.
 
 1. MP4 auto uruchamia lokalny film 320 × 240 przez adres file:///.
 2. MP4 ręcznie używa tego samego pliku. Dotknij Start MP4.
@@ -12,6 +12,13 @@ Wybierz **6 testów**. Nagraj pasek diagnostyczny przez kilka sekund dla każdeg
 4. Animacja C++ pokazuje białą kulę na gradiencie. C++ tworzy arkusz BMP z 16 klatkami, QML wyświetla kolejne fragmenty.
 5. Klatki JPEG pokazują 24 zdjęcia w pętli. Pierwszy problem ma numer od 0 do 23.
 6. FPS interfejsu pokazuje liczbę zdarzeń frameSwapped okna na sekundę. Odczekaj dwie sekundy. Wynik nie mierzy wydajności dekodera.
+
+7. OpenMAX IL otwiera i zwalnia komponent H.264 Renesas bez podawania obrazu.
+8. OpenGL ES sprawdza prywatny bufor RGBA 2 × 2, wykonuje ograniczone czyszczenie i odczytuje piksele. Wynik jest tekstowy.
+9. OpenMAX IL dekoduje pojedynczą klatkę 320 × 240 z lokalnego H.264 Annex B.
+10. W pełnym ekranie dekoduje pojedynczą klatkę 748 × 840. W testach 9 i 10 oczekuj nieruchomych kolorowych pasów. Aplikacja konwertuje NV12 do BMP i pokazuje obraz przez QML. Nie testuje jeszcze ciągłego strumienia ani przesyłania klatek do tekstur GLES.
+
+Testy 7–10 wymagają IHU 3.2. Uruchamiaj pojedynczo przyciskiem „Uruchom test”, bez aktywnej projekcji telefonu. To eksperymentalna integracja z niezweryfikowanym na urządzeniu interfejsem sterownika. Możliwe jest zawieszenie aplikacji. Zapisz etap i kod błędu. Kody 101–102 oznaczają problem z plikiem, 103–109 konfigurację lub bufory, 110 brak klatki w czasie próby, 111 niezgodny bufor lub błąd zapisu BMP, 112–113 bibliotekę lub symbole, 114 problem przy zwalnianiu zasobów (uruchom aplikację ponownie), 115 brak uchwytu, 116 brak wątku, 120–125 błąd testu GLES. Pozostałe wartości mogą pochodzić ze sterownika.
 
 Przy starcie aplikacja sprawdza obecność i odczytuje wszystkie bajty plików. Znak ? oznacza nieustalony stan. OS to kod błędu systemu plików. Odczyt OK nie oznacza poprawnego dekodowania. Po zmianie plików uruchom aplikację ponownie.
 

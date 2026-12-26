@@ -5,17 +5,27 @@
     {
       "id": "0x000000E7",
       "name": "SensusPlay",
-      "version": "0.1.2-alpha",
-      "versionCode": 3,
-      "summary": "Offline diagnostics: MP4 automatic and manual, Qt Multimedia, animated C++ BMP, JPEG, UI FPS. No phone connection.",
+      "version": "0.1.3-alpha",
+      "versionCode": 4,
+      "summary": "IHU 3.2 lab: OpenMAX IL, GLES framebuffer and H.264 still-frame tests. No phone connection.",
       "author": "SensusPlay",
-      "url": "packages/0x000000E7-0.1.2-alpha.zip",
-      "size": 396152,
-      "sha256": "31b057c798494ed53b68ecda1d2e84c8e09e4e5d1c44fbb0aaf08ab62b0a63ba",
+      "url": "packages/0x000000E7-0.1.3-alpha.zip",
+      "size": 403942,
+      "sha256": "5e5eea8039b52d72ad2eff3dff15733f0bf4c28037f066d2cc8483796e3f6e87",
       "ihu": [
         "3.2"
       ],
       "versions": [
+        {
+          "version": "0.1.2-alpha",
+          "versionCode": 3,
+          "url": "packages/0x000000E7-0.1.2-alpha.zip",
+          "size": 396152,
+          "sha256": "31b057c798494ed53b68ecda1d2e84c8e09e4e5d1c44fbb0aaf08ab62b0a63ba",
+          "ihu": [
+            "3.2"
+          ]
+        },
         {
           "version": "0.1.1-alpha",
           "versionCode": 2,
