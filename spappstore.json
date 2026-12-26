@@ -5,17 +5,27 @@
     {
       "id": "0x000000E7",
       "name": "SensusPlay",
-      "version": "0.4.12-alpha",
-      "versionCode": 25,
+      "version": "0.4.13-alpha",
+      "versionCode": 26,
       "summary": "CarPlay picture test: a helper counts and records a few seconds to your stick.",
       "author": "SensusPlay",
-      "url": "packages/0x000000E7-0.4.12-alpha.zip",
-      "size": 1530913,
-      "sha256": "dc1fbc098095bb292909c067f9065d5c2134220b77f4195af76299ef521e638e",
+      "url": "packages/0x000000E7-0.4.13-alpha.zip",
+      "size": 1542984,
+      "sha256": "67a564369d678fa4a54fd381637500ab54f445ab6c523140637d6f4478898d76",
       "ihu": [
         "3.2"
       ],
       "versions": [
+        {
+          "version": "0.4.12-alpha",
+          "versionCode": 25,
+          "url": "packages/0x000000E7-0.4.12-alpha.zip",
+          "size": 1530913,
+          "sha256": "dc1fbc098095bb292909c067f9065d5c2134220b77f4195af76299ef521e638e",
+          "ihu": [
+            "3.2"
+          ]
+        },
         {
           "version": "0.4.11-alpha",
           "versionCode": 24,
@@ -122,16 +132,6 @@
           "url": "packages/0x000000E7-0.4.1-alpha.zip",
           "size": 1535689,
           "sha256": "d8db646cddfa6a65d921a444c295a6df808fa21a5a2626937a84d8d6a2da8f57",
-          "ihu": [
-            "3.2"
-          ]
-        },
-        {
-          "version": "0.4.0-alpha",
-          "versionCode": 13,
-          "url": "packages/0x000000E7-0.4.0-alpha.zip",
-          "size": 1535360,
-          "sha256": "5acb1cc8604f51d2ae9501df1e0f0cf91821d4973c72c89a3ab23cd49df13e19",
           "ihu": [
             "3.2"
           ]
