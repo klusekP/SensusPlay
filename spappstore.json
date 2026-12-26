@@ -1,0 +1,20 @@
+{
+  "format": 1,
+  "name": "SensusPlay Lab",
+  "apps": [
+    {
+      "id": "0x000000E7",
+      "name": "SensusPlay",
+      "version": "0.1.0-alpha",
+      "versionCode": 1,
+      "summary": "Offline video and touch test only. No CarPlay connection. Untested on IHU.",
+      "author": "SensusPlay",
+      "url": "packages/0x000000E7-0.1.0-alpha.zip",
+      "size": 859826,
+      "sha256": "d480fd0028c9ba1c40556c81fa943757b82eddccb9c442b366c62a26040e9f72",
+      "ihu": [
+        "3.2"
+      ]
+    }
+  ]
+}
