@@ -5,17 +5,27 @@
     {
       "id": "0x000000E7",
       "name": "SensusPlay",
-      "version": "0.4.7-alpha",
-      "versionCode": 20,
+      "version": "0.4.8-alpha",
+      "versionCode": 21,
       "summary": "Read-only check of the factory CarPlay program. No live CarPlay video.",
       "author": "SensusPlay",
-      "url": "packages/0x000000E7-0.4.7-alpha.zip",
-      "size": 1509376,
-      "sha256": "4ddfb3d7d146549671339abdfbb103ae8d2500a87f7f14aeb659f1c3f91856c3",
+      "url": "packages/0x000000E7-0.4.8-alpha.zip",
+      "size": 1510340,
+      "sha256": "5e265007fd5eb64ddb4a080ca77ffe00d590a99c0c901437d776c73fed70d54e",
       "ihu": [
         "3.2"
       ],
       "versions": [
+        {
+          "version": "0.4.7-alpha",
+          "versionCode": 20,
+          "url": "packages/0x000000E7-0.4.7-alpha.zip",
+          "size": 1509376,
+          "sha256": "4ddfb3d7d146549671339abdfbb103ae8d2500a87f7f14aeb659f1c3f91856c3",
+          "ihu": [
+            "3.2"
+          ]
+        },
         {
           "version": "0.4.6-alpha",
           "versionCode": 19,
@@ -122,16 +132,6 @@
           "url": "packages/0x000000E7-0.1.8-alpha.zip",
           "size": 411797,
           "sha256": "5926cba3d3ae0644234b7065c496b284e76adc340605d68bbc9ccbcd7ddb7a7a",
-          "ihu": [
-            "3.2"
-          ]
-        },
-        {
-          "version": "0.1.7-alpha",
-          "versionCode": 8,
-          "url": "packages/0x000000E7-0.1.7-alpha.zip",
-          "size": 408903,
-          "sha256": "cb91a2b59af7c526f6fab8965c694810b9a7389f5f42cd48125a1fc8df83af4f",
           "ihu": [
             "3.2"
           ]
