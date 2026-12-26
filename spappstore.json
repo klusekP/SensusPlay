@@ -5,17 +5,37 @@
     {
       "id": "0x000000E7",
       "name": "SensusPlay",
-      "version": "0.4.0-alpha",
-      "versionCode": 13,
-      "summary": "USB discovery and local H.264 receiver test. No CarPlay transport or live phone video.",
+      "version": "0.4.2-alpha",
+      "versionCode": 15,
+      "summary": "USB driver changes, DUM metadata and persistent logs. No CarPlay transport or live phone video.",
       "author": "SensusPlay",
-      "url": "packages/0x000000E7-0.4.0-alpha.zip",
-      "size": 1535360,
-      "sha256": "5acb1cc8604f51d2ae9501df1e0f0cf91821d4973c72c89a3ab23cd49df13e19",
+      "url": "packages/0x000000E7-0.4.2-alpha.zip",
+      "size": 1538917,
+      "sha256": "c35d454f6d1c4b1299411c53ad44e9caf8d278e83049f980eaec587260114166",
       "ihu": [
         "3.2"
       ],
       "versions": [
+        {
+          "version": "0.4.1-alpha",
+          "versionCode": 14,
+          "url": "packages/0x000000E7-0.4.1-alpha.zip",
+          "size": 1535689,
+          "sha256": "d8db646cddfa6a65d921a444c295a6df808fa21a5a2626937a84d8d6a2da8f57",
+          "ihu": [
+            "3.2"
+          ]
+        },
+        {
+          "version": "0.4.0-alpha",
+          "versionCode": 13,
+          "url": "packages/0x000000E7-0.4.0-alpha.zip",
+          "size": 1535360,
+          "sha256": "5acb1cc8604f51d2ae9501df1e0f0cf91821d4973c72c89a3ab23cd49df13e19",
+          "ihu": [
+            "3.2"
+          ]
+        },
         {
           "version": "0.3.0-alpha",
           "versionCode": 12,
@@ -112,26 +132,6 @@
           "url": "packages/0x000000E7-0.1.2-alpha.zip",
           "size": 396152,
           "sha256": "31b057c798494ed53b68ecda1d2e84c8e09e4e5d1c44fbb0aaf08ab62b0a63ba",
-          "ihu": [
-            "3.2"
-          ]
-        },
-        {
-          "version": "0.1.1-alpha",
-          "versionCode": 2,
-          "url": "packages/0x000000E7-0.1.1-alpha.zip",
-          "size": 1859475,
-          "sha256": "64e34de5794072fd9e802e4c9d082002bff9cb476e1600fab558978fda44ab10",
-          "ihu": [
-            "3.2"
-          ]
-        },
-        {
-          "version": "0.1.0-alpha",
-          "versionCode": 1,
-          "url": "packages/0x000000E7-0.1.0-alpha.zip",
-          "size": 859826,
-          "sha256": "d480fd0028c9ba1c40556c81fa943757b82eddccb9c442b366c62a26040e9f72",
           "ihu": [
             "3.2"
           ]
