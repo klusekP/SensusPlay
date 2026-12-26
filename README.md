@@ -2,7 +2,11 @@
 
 W Homebrew dodaj `klusekP/SensusPlay` albo odśwież repozytorium i wybierz aktualizację. IHU 3.2, pakiet 0x000000E7. Testy wykonuj na postoju.
 
-## 0.1.3-alpha
+## 0.1.4-alpha • test USB
+
+Widok „Test USB • Apple” odczytuje ostatnie zdarzenie USB przez maksymalnie 90 sekund. Próbę rozpocznij na postoju z odłączonym telefonem. Włącz odczyt i podłącz iPhone’a. Wskazanie Apple oznacza identyfikator producenta, nie aktywną sesję. Brak odbiornika CarPlay. Nie zmieniaj parowania. Odczyt NDeviceLib wymaga weryfikacji na IHU 3.2.
+
+## Testy z 0.1.3-alpha
 
 Wybierz **10 testów**. Nagraj pasek diagnostyczny przez kilka sekund dla każdego testu.
 

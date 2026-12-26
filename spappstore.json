@@ -5,17 +5,27 @@
     {
       "id": "0x000000E7",
       "name": "SensusPlay",
-      "version": "0.1.3-alpha",
-      "versionCode": 4,
-      "summary": "IHU 3.2 lab: OpenMAX IL, GLES framebuffer and H.264 still-frame tests. No phone connection.",
+      "version": "0.1.4-alpha",
+      "versionCode": 5,
+      "summary": "Apple USB event check for IHU 3.2. Does not launch or mirror CarPlay.",
       "author": "SensusPlay",
-      "url": "packages/0x000000E7-0.1.3-alpha.zip",
-      "size": 403942,
-      "sha256": "5e5eea8039b52d72ad2eff3dff15733f0bf4c28037f066d2cc8483796e3f6e87",
+      "url": "packages/0x000000E7-0.1.4-alpha.zip",
+      "size": 405101,
+      "sha256": "50653716518be015568bedd6b3482bd12641a3d842826f772197e9be897987b6",
       "ihu": [
         "3.2"
       ],
       "versions": [
+        {
+          "version": "0.1.3-alpha",
+          "versionCode": 4,
+          "url": "packages/0x000000E7-0.1.3-alpha.zip",
+          "size": 403942,
+          "sha256": "5e5eea8039b52d72ad2eff3dff15733f0bf4c28037f066d2cc8483796e3f6e87",
+          "ihu": [
+            "3.2"
+          ]
+        },
         {
           "version": "0.1.2-alpha",
           "versionCode": 3,
